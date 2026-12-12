@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-12T12:37:20.908Z",
+  "checkedAt": "2026-12-12T12:47:28.090Z",
   "platforms": {
     "instagram": {
-      "status": "quota_or_auth_check_failed",
+      "pauseUntil": "2026-12-12T13:37:21.590Z",
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
       "reauthRequired": true,
-      "pauseUntil": "2026-12-12T13:37:21.590Z",
+      "checkedAt": "2026-12-12T12:37:21.590Z",
       "pendingItems": 1,
       "eligibleItems": 1,
       "queueEmpty": false,
