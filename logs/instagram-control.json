@@ -1,6 +1,6 @@
 {
-  "pauseUntil": "2026-12-28T18:07:42.768Z",
+  "pauseUntil": "2026-12-29T02:01:31.948Z",
   "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "reauthRequired": true,
-  "checkedAt": "2026-12-28T17:07:42.768Z"
+  "checkedAt": "2026-12-29T01:01:31.948Z"
 }
